@@ -349,3 +349,12 @@ footer span {
         animation: none;
     }
 }
+
+.assam-wish {
+  margin: 25px auto;
+  max-width: 600px;
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  line-height: 1.8;
+}
