@@ -5,65 +5,119 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#050817">
-    <title>Happy New Year 2027 🎆</title>
+
+    <title>Happy New Year 2027 ✨</title>
+
+    <meta name="description"
+        content="A little celebration, a little happiness and warm wishes for your New Year 2027.">
+
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
     <canvas id="fireworks"></canvas>
 
-    <main class="container">
+    <div class="stars"></div>
 
-        <div class="tag">✦ A NEW CHAPTER BEGINS ✦</div>
+    <header class="topbar">
+        <div class="brand">✦ NEW BEGINNINGS</div>
 
-        <p class="welcome">Get ready for something magical</p>
+        <button id="musicButton" class="music-btn">
+            ♫ Music OFF
+        </button>
+    </header>
 
-        <h1>
-            HAPPY<br>
-            <span>NEW YEAR</span>
-            <strong>2027</strong>
-        </h1>
+    <main class="main-container">
 
-        <div class="divider"></div>
+        <div class="eyebrow">
+            ✨ A BRAND NEW CHAPTER ✨
+        </div>
 
-        <p class="message">
-            A new year brings new dreams, new hopes
-            and endless possibilities.
+        <p class="intro">
+            The future is waiting for you...
         </p>
 
-        <button id="wishButton">
-            ✨ Open Your New Year Wish
+        <div class="year-container">
+            <h1>2027</h1>
+            <div class="year-glow"></div>
+        </div>
+
+        <h2>HAPPY NEW YEAR</h2>
+
+        <p class="subtitle">
+            New hopes. New dreams. New possibilities.
+        </p>
+
+        <div class="countdown-card">
+            <p id="countdownTitle">THE CELEBRATION BEGINS IN</p>
+
+            <div id="countdown">
+                <div><strong id="days">00</strong><span>Days</span></div>
+                <div><strong id="hours">00</strong><span>Hours</span></div>
+                <div><strong id="minutes">00</strong><span>Minutes</span></div>
+                <div><strong id="seconds">00</strong><span>Seconds</span></div>
+            </div>
+        </div>
+
+        <p class="wish-intro">
+            A little surprise is waiting for you ❤️
+        </p>
+
+        <button id="wishButton" class="wish-btn">
+            🎁 Reveal Your Special Wish
         </button>
 
         <section id="surprise" class="surprise hidden">
-            <h2>Dear You ❤️</h2>
+
+            <div class="heart">❤️</div>
+
+            <h3>Dear Wonderful Person,</h3>
 
             <p>
-                As we welcome 2027, I wish you a year
-                filled with happiness, good health,
-                success and beautiful memories.
+                Another year has arrived, bringing another
+                opportunity to make beautiful memories.
 
-                May every new day bring you closer
-                to your dreams.
+                May 2027 bring you endless happiness,
+                good health, peace of mind and success.
 
-                Leave behind the worries of yesterday
-                and embrace the opportunities of tomorrow.
+                May your hard work turn into achievements,
+                your dreams become reality and your days
+                be filled with reasons to smile.
 
-                Thank you for being a part of this journey.
+                Forget the disappointments of yesterday.
+                Believe in yourself and keep moving forward.
 
-                Wishing you a wonderful and magical
-                New Year 2027! ❤️
+                No matter what this year brings,
+                I hope you find the strength to make it
+                your most beautiful chapter yet.
+
+                Wishing you and your loved ones
+                a truly magical New Year 2027!
             </p>
 
-            <h3>With warm wishes ✨</h3>
+            <div class="signature">
+                With warm wishes & ❤️
+            </div>
+
+            <div class="gold-line"></div>
+
+            <p class="closing">MAKE 2027 UNFORGETTABLE ✨</p>
+
         </section>
 
-        <p class="footer">
-            Made with ❤️ to welcome 2027
-        </p>
+        <button id="replayButton" class="replay-btn hidden">
+            🎆 Celebrate Again
+        </button>
 
     </main>
 
+    <footer>
+        <p>MADE WITH ❤️ FOR A BEAUTIFUL 2027</p>
+        <span>May your next chapter be extraordinary.</span>
+    </footer>
+
     <script src="script.js"></script>
+
 </body>
 </html>

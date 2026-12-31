@@ -1,4 +1,6 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -7,16 +9,13 @@
 
 body {
     min-height: 100vh;
-    background: radial-gradient(
-        ellipse at bottom,
-        #17264b 0%,
-        #080d21 55%,
-        #02040c 100%
-    );
-    color: white;
-    font-family: Arial, sans-serif;
-    overflow-x: hidden;
+    background:
+        radial-gradient(ellipse at 50% 40%,
+        #182b52 0%, #0a1027 45%, #02040d 100%);
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
     text-align: center;
+    overflow-x: hidden;
 }
 
 #fireworks {
@@ -24,142 +23,280 @@ body {
     inset: 0;
     width: 100%;
     height: 100%;
+    pointer-events: auto;
     z-index: 0;
-    pointer-events: none;
 }
 
-.container {
+.stars {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.5;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#ffd77b 1px, transparent 1px);
+    background-size: 75px 75px, 120px 120px;
+    background-position: 0 0, 40px 50px;
+}
+
+.topbar {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 30px;
+}
+
+.brand {
+    color: #e9c878;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.music-btn {
+    background: #ffffff12;
+    border: 1px solid #d6b56d77;
+    color: #ffdfa0;
+    border-radius: 30px;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.main-container {
     position: relative;
     z-index: 1;
-    min-height: 100vh;
-    width: 100%;
+    min-height: 78vh;
     max-width: 850px;
     margin: auto;
-    padding: 75px 20px 30px;
+    padding: 50px 20px 70px;
     display: flex;
     align-items: center;
     flex-direction: column;
 }
 
-.tag {
-    color: #ffd77b;
-    font-size: 12px;
-    letter-spacing: 4px;
+.eyebrow {
+    color: #eac778;
+    letter-spacing: 5px;
+    font-size: 11px;
     margin-bottom: 25px;
 }
 
-.welcome {
-    color: #c5c9e5;
+.intro {
+    color: #c5c9df;
     font-size: 15px;
-    margin-bottom: 20px;
+    letter-spacing: 1px;
 }
 
-h1 {
-    font-size: clamp(48px, 10vw, 90px);
-    line-height: 1.05;
-    letter-spacing: 3px;
-    font-weight: 900;
+.year-container {
+    position: relative;
+    margin: 10px 0;
 }
 
-h1 span {
-    color: #ffd66b;
-    text-shadow: 0 0 25px #ffae35;
-}
-
-h1 strong {
-    display: block;
-    font-size: 1.5em;
+.year-container h1 {
+    position: relative;
+    z-index: 1;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(100px, 22vw, 190px);
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: 5px;
     background: linear-gradient(
-        90deg,
-        #fff0ae,
-        #ffbd49,
-        #fff4d1
+        180deg,
+        #fff8d7 5%,
+        #f9cf72 45%,
+        #a96a1c 100%
     );
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
-    filter: drop-shadow(0 0 18px #ffb52b);
+    filter: drop-shadow(0 0 20px #e9b34e55);
 }
 
-.divider {
-    width: 100px;
-    height: 2px;
-    background: #eab85b;
-    margin: 30px 0;
+.year-glow {
+    position: absolute;
+    width: 75%;
+    height: 35%;
+    background: #ffb62e;
+    filter: blur(75px);
+    opacity: 0.15;
+    top: 35%;
+    left: 12%;
 }
 
-.message {
-    color: #d2d5e8;
-    max-width: 480px;
-    line-height: 1.8;
-    font-size: 16px;
+h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(22px, 5vw, 36px);
+    color: #ffe3a0;
+    letter-spacing: 5px;
+    margin-top: -5px;
 }
 
-button {
+.subtitle {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #bfc8df;
+    letter-spacing: 1px;
+}
+
+.countdown-card {
     margin-top: 35px;
-    padding: 16px 27px;
-    border: 1px solid #ffe4a0;
-    border-radius: 40px;
-    background: linear-gradient(
-        135deg,
-        #ffcf70,
-        #d98b2e
-    );
-    color: #1a1020;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-    box-shadow: 0 0 25px #ffb33c55;
+    padding: 20px 30px;
+    border: 1px solid #d8b86b55;
+    border-radius: 16px;
+    background: #ffffff09;
+    backdrop-filter: blur(12px);
+    width: min(100%, 490px);
 }
 
-button:hover {
-    transform: scale(1.06);
-    box-shadow: 0 0 35px #ffcc66;
+#countdownTitle {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #e8c77e;
+    margin-bottom: 15px;
+}
+
+#countdown {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+#countdown div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#countdown strong {
+    color: white;
+    font-size: 27px;
+    font-weight: 500;
+}
+
+#countdown span {
+    font-size: 9px;
+    color: #aeb8d3;
+    text-transform: uppercase;
+}
+
+.wish-intro {
+    color: #d5d8e8;
+    margin-top: 38px;
+    font-size: 14px;
+}
+
+.wish-btn {
+    margin-top: 18px;
+    padding: 16px 28px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #ffdf93, #c58a35);
+    color: #201529;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 0 25px #e9b34e44;
+    transition: 0.3s;
+}
+
+.wish-btn:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 0 35px #ffcb66aa;
 }
 
 .surprise {
-    max-width: 560px;
+    width: min(100%, 600px);
     margin-top: 35px;
-    padding: 28px;
-    border: 1px solid #e8c57c66;
-    border-radius: 20px;
-    background: #11182ddd;
-    backdrop-filter: blur(12px);
-    animation: reveal 0.8s ease;
+    padding: 35px;
+    border: 1px solid #e9c87877;
+    border-radius: 22px;
+    background: #101b36e8;
+    backdrop-filter: blur(16px);
+    box-shadow: 0 10px 60px #0005;
+    animation: reveal 1s ease;
 }
 
-.surprise h2 {
-    color: #ffd77b;
-    margin-bottom: 18px;
-}
-
-.surprise p {
-    line-height: 1.9;
-    color: #e7e9f5;
-    white-space: pre-line;
+.heart {
+    font-size: 35px;
+    margin-bottom: 12px;
+    animation: heartbeat 1.4s infinite;
 }
 
 .surprise h3 {
-    color: #ffd77b;
-    margin-top: 22px;
+    color: #ffdc91;
+    font-family: 'Cinzel', serif;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.surprise p {
+    color: #dce1f1;
+    line-height: 2;
+    font-size: 13px;
+    white-space: pre-line;
+}
+
+.signature {
+    color: #ffdb91;
+    font-family: 'Cinzel', serif;
+    margin-top: 25px;
+    font-size: 18px;
+}
+
+.gold-line {
+    width: 70px;
+    height: 2px;
+    background: #e9c878;
+    margin: 25px auto;
+}
+
+.closing {
+    font-size: 11px !important;
+    letter-spacing: 3px;
+    color: #f2ce81 !important;
 }
 
 .hidden {
     display: none;
 }
 
-.footer {
-    margin-top: auto;
-    padding-top: 50px;
-    color: #9298b4;
-    font-size: 12px;
+.replay-btn {
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: transparent;
+    border: 1px solid #e9c878;
+    border-radius: 30px;
+    color: #ffdc91;
+    cursor: pointer;
+}
+
+footer {
+    position: relative;
+    z-index: 1;
+    padding: 25px 15px;
+    color: #c7a85f;
+    letter-spacing: 2px;
+    font-size: 10px;
+}
+
+footer span {
+    display: block;
+    color: #858ca8;
+    margin-top: 10px;
+    letter-spacing: 1px;
+    font-size: 10px;
 }
 
 @keyframes reveal {
     from {
         opacity: 0;
-        transform: translateY(25px);
+        transform: translateY(35px);
     }
     to {
         opacity: 1;
@@ -167,21 +304,48 @@ button:hover {
     }
 }
 
-@media (max-width: 600px) {
-    .container {
-        padding-top: 90px;
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+@media(max-width: 600px) {
+    .topbar {
+        padding: 20px 15px;
     }
 
-    .tag {
+    .brand {
+        font-size: 9px;
         letter-spacing: 2px;
-        font-size: 10px;
     }
 
-    .message {
-        font-size: 14px;
+    .main-container {
+        padding-top: 55px;
+    }
+
+    .eyebrow {
+        letter-spacing: 3px;
+    }
+
+    .countdown-card {
+        padding: 18px 12px;
+    }
+
+    #countdown strong {
+        font-size: 22px;
     }
 
     .surprise {
-        padding: 20px;
+        padding: 25px 18px;
+    }
+
+    .surprise p {
+        font-size: 12px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    .heart {
+        animation: none;
     }
 }
